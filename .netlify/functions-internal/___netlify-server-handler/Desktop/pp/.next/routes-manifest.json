@@ -1,0 +1,266 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/attendance",
+      "regex": "^/api/attendance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/attendance(?:/)?$"
+    },
+    {
+      "page": "/api/attendance/log",
+      "regex": "^/api/attendance/log(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/attendance/log(?:/)?$"
+    },
+    {
+      "page": "/api/attendance/seed",
+      "regex": "^/api/attendance/seed(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/attendance/seed(?:/)?$"
+    },
+    {
+      "page": "/api/chapter-pdfs",
+      "regex": "^/api/chapter\\-pdfs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chapter\\-pdfs(?:/)?$"
+    },
+    {
+      "page": "/api/chem-explain",
+      "regex": "^/api/chem\\-explain(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chem\\-explain(?:/)?$"
+    },
+    {
+      "page": "/api/daily-sync",
+      "regex": "^/api/daily\\-sync(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/daily\\-sync(?:/)?$"
+    },
+    {
+      "page": "/api/discipline-data",
+      "regex": "^/api/discipline\\-data(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/discipline\\-data(?:/)?$"
+    },
+    {
+      "page": "/api/inventory-notes",
+      "regex": "^/api/inventory\\-notes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/inventory\\-notes(?:/)?$"
+    },
+    {
+      "page": "/api/jarvis",
+      "regex": "^/api/jarvis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/jarvis(?:/)?$"
+    },
+    {
+      "page": "/api/pyq-arena/grade",
+      "regex": "^/api/pyq\\-arena/grade(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pyq\\-arena/grade(?:/)?$"
+    },
+    {
+      "page": "/api/pyq-arena/questions",
+      "regex": "^/api/pyq\\-arena/questions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pyq\\-arena/questions(?:/)?$"
+    },
+    {
+      "page": "/api/pyq-boss",
+      "regex": "^/api/pyq\\-boss(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pyq\\-boss(?:/)?$"
+    },
+    {
+      "page": "/api/recall",
+      "regex": "^/api/recall(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/recall(?:/)?$"
+    },
+    {
+      "page": "/api/syllabus",
+      "regex": "^/api/syllabus(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/syllabus(?:/)?$"
+    },
+    {
+      "page": "/api/truth-terminal",
+      "regex": "^/api/truth\\-terminal(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/truth\\-terminal(?:/)?$"
+    },
+    {
+      "page": "/api/upload-note",
+      "regex": "^/api/upload\\-note(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/upload\\-note(?:/)?$"
+    },
+    {
+      "page": "/api/vision-scan",
+      "regex": "^/api/vision\\-scan(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vision\\-scan(?:/)?$"
+    },
+    {
+      "page": "/api/vision-scan-batch",
+      "regex": "^/api/vision\\-scan\\-batch(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vision\\-scan\\-batch(?:/)?$"
+    },
+    {
+      "page": "/api/war-complete",
+      "regex": "^/api/war\\-complete(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/war\\-complete(?:/)?$"
+    },
+    {
+      "page": "/api/war-state",
+      "regex": "^/api/war\\-state(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/war\\-state(?:/)?$"
+    },
+    {
+      "page": "/api/weekly-schedule",
+      "regex": "^/api/weekly\\-schedule(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/weekly\\-schedule(?:/)?$"
+    },
+    {
+      "page": "/api/xp-penalty",
+      "regex": "^/api/xp\\-penalty(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/xp\\-penalty(?:/)?$"
+    },
+    {
+      "page": "/bio-boss",
+      "regex": "^/bio\\-boss(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/bio\\-boss(?:/)?$"
+    },
+    {
+      "page": "/biology",
+      "regex": "^/biology(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/biology(?:/)?$"
+    },
+    {
+      "page": "/biovault",
+      "regex": "^/biovault(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/biovault(?:/)?$"
+    },
+    {
+      "page": "/chemistry",
+      "regex": "^/chemistry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/chemistry(?:/)?$"
+    },
+    {
+      "page": "/discipline",
+      "regex": "^/discipline(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/discipline(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/mind-memory",
+      "regex": "^/mind\\-memory(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/mind\\-memory(?:/)?$"
+    },
+    {
+      "page": "/offline-physics",
+      "regex": "^/offline\\-physics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/offline\\-physics(?:/)?$"
+    },
+    {
+      "page": "/physics",
+      "regex": "^/physics(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/physics(?:/)?$"
+    },
+    {
+      "page": "/pyq-arena",
+      "regex": "^/pyq\\-arena(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pyq\\-arena(?:/)?$"
+    },
+    {
+      "page": "/truth-terminal",
+      "regex": "^/truth\\-terminal(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/truth\\-terminal(?:/)?$"
+    },
+    {
+      "page": "/war-room",
+      "regex": "^/war\\-room(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/war\\-room(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

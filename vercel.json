@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "study-app",
+  "buildCommand": "npm run build",
+  "outputDirectory": "out",
+  "installCommand": "npm install",
+  "framework": "nextjs"
+}

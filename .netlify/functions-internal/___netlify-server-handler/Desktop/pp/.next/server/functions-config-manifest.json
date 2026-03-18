@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/attendance": {},
+    "/api/attendance/log": {},
+    "/api/attendance/seed": {},
+    "/api/chapter-pdfs": {},
+    "/api/chem-explain": {},
+    "/api/daily-sync": {},
+    "/api/inventory-notes": {},
+    "/api/jarvis": {},
+    "/api/pyq-arena/grade": {},
+    "/api/pyq-arena/questions": {},
+    "/api/pyq-boss": {},
+    "/api/recall": {},
+    "/api/syllabus": {},
+    "/api/truth-terminal": {},
+    "/api/upload-note": {},
+    "/api/vision-scan": {},
+    "/api/vision-scan-batch": {},
+    "/api/war-complete": {},
+    "/api/war-state": {},
+    "/api/weekly-schedule": {}
+  }
+}
